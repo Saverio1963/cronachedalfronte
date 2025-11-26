@@ -227,8 +227,6 @@ export const bookData = {
   ],
   
   purchaseLinks: [
-    { name: "Amazon", url: "#", available: false },
-    { name: "IBS", url: "#", available: false },
-    { name: "Feltrinelli", url: "#", available: false }
+    { name: "Amazon", url: "#", available: false }
   ]
 };
