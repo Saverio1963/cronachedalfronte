@@ -14,24 +14,6 @@ export const bookData = {
       text: "Cronache dal fronte invisibile raccoglie le memorie e le testimonianze di un Servitore dello Stato, che ancora oggi, dopo quarantun anni di servizio, continua a incarnare in sé il desiderio di ricordare, riflettere, raccontare il sacrificio e l'onore di chi si spende per la giustizia facendone una scelta quotidiana. Nelle pagine il lettore potrà trovare il racconto lucido e dettagliato di una lotta contro il male declinato nelle sue molteplici forme - operazioni antimafia, indagini sul narcotraffico internazionale, omicidi efferati. Racconti dal fronte invisibile che ci parlano dell'importanza di non voltarsi dall'altra parte, per non dimenticare tutte le persone innocenti, i magistrati e gli appartenenti alle forze dell'ordine caduti sotto i colpi della criminalità. La lotta alla criminalità non è solo un fatto di polizia: è una battaglia culturale, una responsabilità collettiva, una questione di coscienza.",
       rating: 5,
       official: true
-    },
-    {
-      id: 2,
-      name: "Laura Bianchi",
-      text: "Ogni capitolo è una testimonianza di coraggio e dedizione. Le operazioni contro la mafia, il narcotraffico e gli assalti ai portavalori sono descritte con precisione e umanità. Un'opera che merita di essere letta.",
-      rating: 5
-    },
-    {
-      id: 3,
-      name: "Giuseppe Verdi",
-      text: "Non è solo un libro di cronaca, è un viaggio nell'anima di chi ha scelto di servire lo Stato. Le storie di 'Commando' e 'La fabbrica della morte' ti lasciano senza fiato. Consigliatissimo.",
-      rating: 5
-    },
-    {
-      id: 4,
-      name: "Anna Romano",
-      text: "Ho letto questo libro tutto d'un fiato. La scrittura è diretta, le emozioni sono autentiche. Si sente la passione e il dolore dietro ogni parola. Un tributo a tutti i servitori dello Stato.",
-      rating: 5
     }
   ],
   
