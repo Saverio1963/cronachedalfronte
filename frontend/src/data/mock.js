@@ -10,9 +10,10 @@ export const bookData = {
   reviews: [
     {
       id: 1,
-      name: "Marco Rossi",
-      text: "Un libro che ti entra dentro. Storie vere raccontate con una sincerità disarmante. Saverio Santoniccolo ci fa vivere 41 anni di servizio nell'Arma dei Carabinieri con una narrazione che non lascia spazio alla retorica.",
-      rating: 5
+      name: "Scheda Tecnica - Youcanprint",
+      text: "Cronache dal fronte invisibile raccoglie le memorie e le testimonianze di un Servitore dello Stato, che ancora oggi, dopo quarantun anni di servizio, continua a incarnare in sé il desiderio di ricordare, riflettere, raccontare il sacrificio e l'onore di chi si spende per la giustizia facendone una scelta quotidiana. Nelle pagine il lettore potrà trovare il racconto lucido e dettagliato di una lotta contro il male declinato nelle sue molteplici forme - operazioni antimafia, indagini sul narcotraffico internazionale, omicidi efferati. Racconti dal fronte invisibile che ci parlano dell'importanza di non voltarsi dall'altra parte, per non dimenticare tutte le persone innocenti, i magistrati e gli appartenenti alle forze dell'ordine caduti sotto i colpi della criminalità. La lotta alla criminalità non è solo un fatto di polizia: è una battaglia culturale, una responsabilità collettiva, una questione di coscienza.",
+      rating: 5,
+      official: true
     },
     {
       id: 2,
