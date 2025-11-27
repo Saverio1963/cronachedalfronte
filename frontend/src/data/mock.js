@@ -7,6 +7,33 @@ export const bookData = {
   
   synopsis: "Resilienza, dolore, speranza, quotidianità. È un viaggio autentico e crudo nelle indagini, nelle notti, nelle scelte e nelle ferite di un uomo che ha servito lo Stato per quarantuno anni. Saverio Santoniccolo, Luogotenente in Carica Speciale dell'Arma dei Carabinieri, ora in congedo, racconta con voce diretta e profonda le operazioni contro la mafia, il narcotraffico internazionale, gli assalti per rapine ai portavalori. Le stragi e gli omicidi che hanno segnato intere comunità, la cattura di latitanti e il dolore per la perdita di colleghi e innocenti. Queste pagine non sono solo cronaca: sono memoria viva, testimonianza morale, resistenza civile.",
   
+  reviews: [
+    {
+      id: 1,
+      name: "Marco Rossi",
+      text: "Un libro che ti entra dentro. Storie vere raccontate con una sincerità disarmante. Saverio Santoniccolo ci fa vivere 41 anni di servizio nell'Arma dei Carabinieri con una narrazione che non lascia spazio alla retorica.",
+      rating: 5
+    },
+    {
+      id: 2,
+      name: "Laura Bianchi",
+      text: "Ogni capitolo è una testimonianza di coraggio e dedizione. Le operazioni contro la mafia, il narcotraffico e gli assalti ai portavalori sono descritte con precisione e umanità. Un'opera che merita di essere letta.",
+      rating: 5
+    },
+    {
+      id: 3,
+      name: "Giuseppe Verdi",
+      text: "Non è solo un libro di cronaca, è un viaggio nell'anima di chi ha scelto di servire lo Stato. Le storie di 'Commando' e 'La fabbrica della morte' ti lasciano senza fiato. Consigliatissimo.",
+      rating: 5
+    },
+    {
+      id: 4,
+      name: "Anna Romano",
+      text: "Ho letto questo libro tutto d'un fiato. La scrittura è diretta, le emozioni sono autentiche. Si sente la passione e il dolore dietro ogni parola. Un tributo a tutti i servitori dello Stato.",
+      rating: 5
+    }
+  ],
+  
   chapters: [
     { number: "1", title: "Il giuramento e la prima uniforme" },
     { number: "2", title: "L'arrivo a Bardulos" },
