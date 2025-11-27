@@ -30,7 +30,7 @@ export const bookData = {
   quoteAuthor: "Saverio Santoniccolo",
   
   contact: {
-    email: "saverio.santoniccolo@gmail.com",
+    email: "info@saveriosantoniccolo.it",
     social: {
       facebook: "Saverio Santoniccolo",
       instagram: "Saverio Santoniccolo",
