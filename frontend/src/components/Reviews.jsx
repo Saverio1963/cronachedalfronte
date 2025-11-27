@@ -31,8 +31,57 @@ export const Reviews = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 gap-8">
             {bookData.reviews.map((review) => (
+              <div
+                key={review.id}
+                className={`review-card bg-bg-card p-8 rounded-lg border ${
+                  review.official 
+                    ? 'border-brand-primary border-2 md:col-span-1' 
+                    : 'border-border-medium'
+                } hover:border-brand-primary transition-all duration-300 ${
+                  review.official ? '' : 'transform hover:scale-105'
+                }`}
+              >
+                {review.official && (
+                  <div className="mb-4">
+                    <span className="inline-block px-4 py-1 bg-brand-primary text-text-inverse text-sm font-semibold rounded-full">
+                      Recensione Ufficiale
+                    </span>
+                  </div>
+                )}
+                
+                <div className="flex items-center gap-2 mb-4">
+                  {renderStars(review.rating)}
+                </div>
+                
+                <p className={`text-text-secondary mb-6 leading-relaxed italic ${
+                  review.official ? 'body-medium' : 'body-medium'
+                }`}>
+                  "{review.text}"
+                </p>
+                
+                <div className="flex items-center gap-3 pt-4 border-t border-border-medium">
+                  <div className="w-12 h-12 rounded-full bg-secondary-olive flex items-center justify-center">
+                    <span className="heading-5 text-brand-primary">
+                      {review.official ? '📖' : review.name.split(' ').map(n => n[0]).join('')}
+                    </span>
+                  </div>
+                  <div>
+                    <p className="body-small text-text-primary font-semibold">
+                      {review.name}
+                    </p>
+                    <p className="caption text-text-secondary">
+                      {review.official ? 'Casa Editrice' : 'Lettore verificato'}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+            {bookData.reviews.filter(r => !r.official).slice(1).map((review) => (
               <div
                 key={review.id}
                 className="review-card bg-bg-card p-8 rounded-lg border border-border-medium hover:border-brand-primary transition-all duration-300 transform hover:scale-105"
