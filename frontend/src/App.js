@@ -8,6 +8,7 @@ import { AboutAuthor } from "./components/AboutAuthor";
 import { WhyIWrote } from "./components/WhyIWrote";
 import { Quote } from "./components/Quote";
 import { BookExcerpts } from "./components/BookExcerpts";
+import { Reviews } from "./components/Reviews";
 import { Gallery } from "./components/Gallery";
 import { Purchase } from "./components/Purchase";
 import { ContactForm } from "./components/ContactForm";
@@ -26,6 +27,7 @@ function App() {
         <WhyIWrote />
         <Quote />
         <BookExcerpts />
+        <Reviews />
         <Gallery />
         <Purchase />
         <ContactForm />
