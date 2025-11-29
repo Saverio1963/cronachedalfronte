@@ -18,10 +18,11 @@ export const Header = () => {
             <span className="text-brand-primary font-semibold text-lg">Cronache dal fronte invisibile</span>
           </div>
           
-          <div className="hidden md:flex items-center gap-4">
+          <div className="hidden md:flex items-center gap-3">
             <button onClick={() => scrollToSection('home')} className="nav-link">Home</button>
             <button onClick={() => scrollToSection('libro')} className="nav-link">Il Libro</button>
             <button onClick={() => scrollToSection('capitoli')} className="nav-link">Capitoli</button>
+            <button onClick={() => scrollToSection('prefazione')} className="nav-link">Prefazione</button>
             <button onClick={() => scrollToSection('autore')} className="nav-link">L'Autore</button>
             <button onClick={() => scrollToSection('perche')} className="nav-link">Perché</button>
             <button onClick={() => scrollToSection('estratti')} className="nav-link">Estratti</button>
