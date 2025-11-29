@@ -4,6 +4,7 @@ import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { AboutBook } from "./components/AboutBook";
 import { Chapters } from "./components/Chapters";
+import { Preface } from "./components/Preface";
 import { AboutAuthor } from "./components/AboutAuthor";
 import { WhyIWrote } from "./components/WhyIWrote";
 import { Quote } from "./components/Quote";
@@ -23,6 +24,7 @@ function App() {
         <Hero />
         <AboutBook />
         <Chapters />
+        <Preface />
         <AboutAuthor />
         <WhyIWrote />
         <Quote />
