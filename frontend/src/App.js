@@ -23,8 +23,8 @@ function App() {
       <main>
         <Hero />
         <AboutBook />
-        <Chapters />
         <Preface />
+        <Chapters />
         <AboutAuthor />
         <WhyIWrote />
         <Quote />
