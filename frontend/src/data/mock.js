@@ -237,6 +237,10 @@ export const bookData = {
   ],
   
   purchaseLinks: [
-    { name: "Amazon", url: "#", available: false }
+    { name: "Amazon", url: "#", available: false },
+    { name: "IBS", url: "#", available: false },
+    { name: "Mondadori Store", url: "#", available: false },
+    { name: "Libreria Universitaria", url: "#", available: false },
+    { name: "La Feltrinelli", url: "#", available: false }
   ]
 };
