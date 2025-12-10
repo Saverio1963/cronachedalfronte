@@ -136,7 +136,7 @@ export const BiografiaCompleta = () => {
                   <li>Dal 2019 è formalmente Comandante della Sezione Operativa della Compagnia Carabinieri di Barletta.</li>
                   <li>Nel corso della carriera gli vengono riconosciuti 15 encomi per meritoria attività investigativa da parte di varie autorità giudiziarie e numerosi premi civili.</li>
                   <li>È insignito dell'Onorificenza di Cavaliere al Merito della Repubblica Italiana dal Presidente della Repubblica Sergio Mattarella.</li>
-                  <li>Va in congedo per limiti di età dopo circa 40 anni di servizio, lasciando l'Arma come luogotenente "carica speciale" e considerato uno degli investigatori simbolo del territorio Barletta–Andria–Trani.</li>
+                  <li>Va in congedo per limiti di età dopo 41 anni di servizio, lasciando l'Arma come luogotenente "carica speciale" e considerato uno degli investigatori simbolo del territorio Barletta–Andria–Trani.</li>
                 </ul>
               </div>
 
