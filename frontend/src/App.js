@@ -1,5 +1,6 @@
 import React from "react";
 import "./App.css";
+import { Routes, Route } from "react-router-dom";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { AboutBook } from "./components/AboutBook";
@@ -15,26 +16,36 @@ import { Purchase } from "./components/Purchase";
 import { ContactForm } from "./components/ContactForm";
 import { Footer } from "./components/Footer";
 import { Toaster } from "./components/ui/sonner";
+import { BiografiaCompleta } from "./pages/BiografiaCompleta";
+
+const HomePage = () => (
+  <>
+    <Header />
+    <main>
+      <Hero />
+      <AboutBook />
+      <Preface />
+      <Chapters />
+      <AboutAuthor />
+      <WhyIWrote />
+      <Quote />
+      <BookExcerpts />
+      <Reviews />
+      <Gallery />
+      <Purchase />
+      <ContactForm />
+    </main>
+    <Footer />
+  </>
+);
 
 function App() {
   return (
     <div className="App">
-      <Header />
-      <main>
-        <Hero />
-        <AboutBook />
-        <Preface />
-        <Chapters />
-        <AboutAuthor />
-        <WhyIWrote />
-        <Quote />
-        <BookExcerpts />
-        <Reviews />
-        <Gallery />
-        <Purchase />
-        <ContactForm />
-      </main>
-      <Footer />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/biografia-completa" element={<BiografiaCompleta />} />
+      </Routes>
       <Toaster />
     </div>
   );
