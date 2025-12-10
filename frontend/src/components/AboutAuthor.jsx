@@ -4,6 +4,8 @@ import { bookData } from '../data/mock';
 import { Award, Users, Building, ArrowRight } from 'lucide-react';
 
 export const AboutAuthor = () => {
+  const navigate = useNavigate();
+  
   const achievements = [
     {
       icon: Award,
