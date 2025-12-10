@@ -60,6 +60,17 @@ export const AboutAuthor = () => {
                 );
               })}
             </div>
+
+            {/* Pulsante Scopri di più */}
+            <div className="mt-10 text-center">
+              <button 
+                onClick={() => navigate('/biografia-completa')}
+                className="btn-primary flex items-center gap-2 mx-auto"
+              >
+                Scopri di più
+                <ArrowRight className="w-5 h-5" />
+              </button>
+            </div>
           </div>
         </div>
       </div>
