@@ -1,6 +1,7 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import { bookData } from '../data/mock';
-import { Award, Users, Building } from 'lucide-react';
+import { Award, Users, Building, ArrowRight } from 'lucide-react';
 
 export const AboutAuthor = () => {
   const achievements = [
