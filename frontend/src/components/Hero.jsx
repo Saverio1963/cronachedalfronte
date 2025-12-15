@@ -49,6 +49,24 @@ export const Hero = () => {
             </div>
           </div>
         </div>
+
+        {/* Book Trailer Video */}
+        <div className="mt-20 max-w-4xl mx-auto">
+          <div className="text-center mb-8">
+            <h2 className="heading-4 text-brand-primary mb-4">Guarda il Book Trailer</h2>
+            <div className="w-20 h-1 bg-brand-primary mx-auto"></div>
+          </div>
+          <div className="book-trailer-container bg-bg-card p-4 rounded-lg border-2 border-brand-primary">
+            <video 
+              controls
+              className="w-full h-auto rounded-lg"
+              poster={bookData.coverImage}
+            >
+              <source src="/book-trailer.mp4" type="video/mp4" />
+              Il tuo browser non supporta la riproduzione video.
+            </video>
+          </div>
+        </div>
       </div>
     </section>
   );
