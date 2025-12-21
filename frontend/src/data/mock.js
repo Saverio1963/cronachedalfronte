@@ -243,6 +243,7 @@ export const bookData = {
   ],
   
   purchaseLinks: [
+    { name: "Youcanprint", url: "https://store.youcanprint.it/cronache-dal-fronte-invisibile-storie-di-vita-vissuta/b/ab2e4520-09b5-53f8-bdc3-85e3fc73c413", available: true },
     { name: "Amazon", url: "#", available: false },
     { name: "IBS", url: "#", available: false },
     { name: "Mondadori Store", url: "#", available: false },
