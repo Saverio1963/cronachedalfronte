@@ -121,6 +121,13 @@ export const bookData = {
               caption: "Servizio Teleregione - Operazione Commando",
               type: "video",
               thumbnail: "/commando_teleregione_thumb.jpg"
+            },
+            {
+              id: 24,
+              image: "https://youtu.be/y8uf-rS3-68?si=PeQ-UbvlJra5GLe1",
+              caption: "Servizio giornalistico - Operazione Commando",
+              type: "youtube",
+              youtubeId: "y8uf-rS3-68"
             }
           ]
         }
