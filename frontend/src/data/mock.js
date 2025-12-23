@@ -246,7 +246,7 @@ export const bookData = {
     { name: "Youcanprint", url: "https://store.youcanprint.it/cronache-dal-fronte-invisibile-storie-di-vita-vissuta/b/ab2e4520-09b5-53f8-bdc3-85e3fc73c413", available: true },
     { name: "Amazon", url: "https://amzn.eu/d/i7lCUP7", available: true },
     { name: "Unilibro", url: "https://www.unilibro.it/libro/santoniccolo-saverio/cronache-fronte-invisibile-storie-vita-vissuta/9791224032250?idaff=googlebase-10", available: true },
-    { name: "IBS", url: "#", available: false },
+    { name: "IBS", url: "https://www.ibs.it/cronache-dal-fronte-invisibile-storie-libro-saverio-santoniccolo/e/9791224032250", available: true },
     { name: "Mondadori Store", url: "https://www.mondadoristore.it/cronache_dal_fronte_invisibile._storie_di_vita_vissuta/p/9791224032250", available: true },
     { name: "Libreria Universitaria", url: "#", available: false },
     { name: "La Feltrinelli", url: "#", available: false }
