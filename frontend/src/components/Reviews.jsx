@@ -35,7 +35,7 @@ export const Reviews = () => {
             {bookData.reviews.map((review) => (
               <div
                 key={review.id}
-                className="review-card bg-bg-card p-10 rounded-lg border-2 border-brand-primary"
+                className="review-card bg-bg-card p-10 rounded-lg border-2 border-brand-primary mb-8"
               >
                 <div className="mb-4">
                   <span className="inline-block px-4 py-1 bg-brand-primary text-text-inverse text-sm font-semibold rounded-full">
@@ -68,6 +68,39 @@ export const Reviews = () => {
                 </div>
               </div>
             ))}
+
+            {/* Classifica Amazon */}
+            <div className="review-card bg-bg-card p-8 rounded-lg border-2 border-brand-primary mb-8">
+              <div className="mb-4">
+                <span className="inline-block px-4 py-1 bg-brand-primary text-text-inverse text-sm font-semibold rounded-full">
+                  Classifica Amazon
+                </span>
+              </div>
+              <h3 className="heading-5 text-brand-primary mb-4">Novità letterarie più interessanti</h3>
+              <img 
+                src="/amazon-classifica.jpg" 
+                alt="Classifica Amazon - Novità letterarie più interessanti"
+                className="w-full h-auto rounded-lg border border-border-medium cursor-pointer hover:border-brand-primary transition-all"
+                onClick={() => window.open('/amazon-classifica.jpg', '_blank')}
+              />
+            </div>
+
+            {/* Video TeleBari */}
+            <div className="review-card bg-bg-card p-8 rounded-lg border-2 border-brand-primary">
+              <div className="mb-4">
+                <span className="inline-block px-4 py-1 bg-brand-primary text-text-inverse text-sm font-semibold rounded-full">
+                  Video TeleBari
+                </span>
+              </div>
+              <h3 className="heading-5 text-brand-primary mb-4">Servizio giornalistico sul libro</h3>
+              <video 
+                controls
+                className="w-full h-auto rounded-lg"
+              >
+                <source src="/telebari-video.mp4" type="video/mp4" />
+                Il tuo browser non supporta la riproduzione video.
+              </video>
+            </div>
           </div>
         </div>
       </div>
