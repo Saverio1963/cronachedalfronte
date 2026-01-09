@@ -32,7 +32,7 @@ export const Reviews = () => {
           <div className="text-center mb-16">
             <div className="flex items-center justify-center gap-3 mb-6">
               <Quote className="w-8 h-8 text-brand-primary" />
-              <h2 className="heading-1 text-brand-primary">Recensioni e Messaggi dei Lettori</h2>
+              <h2 className="heading-1 text-brand-primary">Recensioni e Feedback dei Lettori</h2>
             </div>
             <div className="w-24 h-1 bg-brand-primary mx-auto mb-8"></div>
             <p className="body-medium text-text-secondary">
@@ -53,14 +53,14 @@ export const Reviews = () => {
               Recensioni
             </button>
             <button
-              onClick={() => setActiveTab('messaggi')}
+              onClick={() => setActiveTab('feedback')}
               className={`px-8 py-3 rounded-full font-semibold transition-all duration-300 ${
-                activeTab === 'messaggi'
+                activeTab === 'feedback'
                   ? 'bg-brand-primary text-text-inverse'
                   : 'bg-bg-card text-text-secondary border border-border-medium hover:border-brand-primary'
               }`}
             >
-              Messaggi
+              Feedback
             </button>
           </div>
 
