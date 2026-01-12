@@ -217,9 +217,10 @@ export const bookData = {
           photos: [
             {
               id: 25,
-              image: "https://via.placeholder.com/600x400/1a3a4a/00d4ff?text=Foto+da+aggiungere",
-              caption: "La fuga armata - [Didascalia da aggiungere]",
-              type: "image"
+              image: "https://via.placeholder.com/600x400/1a3a4a/00d4ff?text=Articolo+RomaToday",
+              caption: "Articolo su RomaToday - Arresti dopo la fuga armata",
+              type: "link",
+              url: "https://www.romatoday.it/cronaca/arresti-antonio-scelsi-giuseppe-cirino-finocchio.html"
             }
           ]
         }
