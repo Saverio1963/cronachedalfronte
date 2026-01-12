@@ -207,6 +207,24 @@ export const bookData = {
         }
       }
     },
+    fugaArmata: {
+      title: "La fuga armata",
+      description: "Inseguimento e cattura di latitanti armati",
+      phases: {
+        generale: {
+          title: "Operazione",
+          description: "",
+          photos: [
+            {
+              id: 25,
+              image: "https://via.placeholder.com/600x400/1a3a4a/00d4ff?text=Foto+da+aggiungere",
+              caption: "La fuga armata - [Didascalia da aggiungere]",
+              type: "image"
+            }
+          ]
+        }
+      }
+    },
     altri: {
       title: "Altri Eventi",
       description: "Presentazioni del libro e momenti storici",
