@@ -1,6 +1,6 @@
 import React from 'react';
 import { bookData } from '../data/mock';
-import { ShoppingCart, ExternalLink } from 'lucide-react';
+import { ShoppingCart, ExternalLink, Heart } from 'lucide-react';
 
 export const Purchase = () => {
   return (
