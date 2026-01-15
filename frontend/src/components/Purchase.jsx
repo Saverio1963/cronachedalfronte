@@ -10,6 +10,18 @@ export const Purchase = () => {
           <div className="text-center mb-16">
             <h2 className="heading-1 mb-6 text-brand-primary">Dove Acquistare</h2>
             <div className="w-24 h-1 bg-brand-primary mx-auto mb-8"></div>
+            
+            {/* Avviso beneficenza */}
+            <div className="bg-secondary-olive border-2 border-brand-primary rounded-lg p-6 mb-8 max-w-2xl mx-auto">
+              <div className="flex items-center justify-center gap-3 mb-4">
+                <Heart className="w-8 h-8 text-brand-primary" />
+                <p className="heading-5 text-brand-primary">Una causa nobile</p>
+              </div>
+              <p className="body-medium text-text-primary leading-relaxed">
+                Il ricavato della vendita del libro sarà devoluto agli orfani, figli dei colleghi caduti in servizio.
+              </p>
+            </div>
+
             <p className="body-medium text-text-secondary">
               Il libro sarà presto disponibile nelle principali librerie online
             </p>
